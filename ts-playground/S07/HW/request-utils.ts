@@ -13,11 +13,24 @@ export function formatRequestId(
   id: number,
   prefix: string = 'REQ'
 ): string {
+  
+  if (id < 1) {
+    throw new Error("Request ID must be a positive integer.");
+  }
+
+  if (prefix.trim().length === 0) {
+    throw new Error("Prefix cannot be empty.");
+  }
+  
   return `${prefix}-${String(id).padStart(4, '0')}`;
 }
 
 // Calculate SLA hours based on priority
 export function slaHours(priority: number): number {
+  if (priority < 1 || priority > 4) {
+    throw new Error("Priority must be in the range 1-4.");
+  }
+  
   if (priority === 1) {
     return 4;
   }

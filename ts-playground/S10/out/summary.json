@@ -1,0 +1,31 @@
+{
+  "Submitted": [
+    {
+      "request": {
+        "id": 201,
+        "title": "Broken swing on the playground",
+        "category": "Parks",
+        "priority": 3,
+        "status": "Submitted",
+        "hoursOpen": 30
+      },
+      "slaHours": 24,
+      "overdueHours": 6
+    }
+  ],
+  "In Review": [
+    {
+      "request": {
+        "id": 208,
+        "title": "Pothole on the ring road",
+        "category": "Roads",
+        "priority": 1,
+        "status": "In Review",
+        "hoursOpen": 7
+      },
+      "slaHours": 4,
+      "overdueHours": 3
+    }
+  ],
+  "Resolved": []
+}
