@@ -1,0 +1,8 @@
+Bug 1: Line 108 – Incorrect starting index in the loop
+
+correct loop:
+for (let i = 0; i < requests.length; i++)
+
+Bug2: already discussed in the session - SLAcalculation for statuses 2 and 3
+
+Bug 3: already discussed in the session - average open requests calculation was wrong
