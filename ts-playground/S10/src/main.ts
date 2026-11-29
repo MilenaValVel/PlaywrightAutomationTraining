@@ -14,4 +14,21 @@ function main(): void {
   process.exitCode = invalid.length > 0 ? 1 : 0;
 }
 
-main();
+try {
+  main();
+} catch (error) {
+  if (error instanceof Error) {
+    console.error(`Error: ${error.message}`);
+  } else {
+    console.error('Unexpected error.');
+  }
+
+  process.exitCode = 1;
+}
+
+
+//npx tsx src/main.ts data/requests.json
+
+//npx tsx src/main.ts data/broken.json
+
+//npx tsx src/main.ts data/malformed.json
