@@ -44,3 +44,6 @@ export function overdueHours(r: ServiceRequest): number {
 
   return 0;
 }
+
+export const isOverdue = (r: ServiceRequest): boolean =>
+  r.status !== 'Resolved' && r.hoursOpen > slaHours(r.priority);
