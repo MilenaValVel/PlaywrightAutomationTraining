@@ -1,0 +1,19 @@
+// Build a selector cheat sheet for the New Request wizard (all 5 steps): one CSS selector and the role + name for every input and button
+// Mark which elements have a data-testid and which would need one
+
+Wizard step 1: Basic Information
+
+----- CSS selector -------------------------------|----- Role --------|------  Accessible name ------                     	
+input[name="title"]                               | textbox           |    Request Title                                  
+textarea[name="description"]                      | textbox           |    Description                                    
+input[name="dateOfRequest"]                       | Date              |    Date of Request                               
+[data-testid="cs-new-request-category"]           |                   |                                                    
+div[role="combobox"]                              | combobox          |                                                    
+input[name="priority"][value="LOW"]               | radio             |   Low                                              
+input[name="priority"][value="MEDIUM"]            | radio             |   Medium                                          
+input[name="priority"][value="HIGH"]              | radio             |   High                                            
+input[name="priority"][value="URGENT"]            | radio             |   Urgent                                           
+[data-testid="cs-new-request-emergency"]          |                   |   Is this an emergency                             
+input[type="checkbox"]                            | checkbox          |   Is this an emergency Is this an emergency 
+button[data-testid="cs-new-request-wizard-next"]  | button            |   Next
+button[data-testid="cs-new-request-wizard-cancel"]| button            |   Cancel              
