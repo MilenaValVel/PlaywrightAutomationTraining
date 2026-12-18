@@ -8,7 +8,7 @@ import { uniqueTitle, submitRequest } from '../helpers/requests';
 // Find the root cause, fix it properly and explain it in FIXES.md.
 
 test('citizen submits a broken street light request', async ({ page }) => {
-  test.setTimeout(40000);
+  //test.setTimeout(40000);
   
   const createdTitle: string = uniqueTitle('Broken street light');
   await loginAs(page, 'Citizen');
@@ -48,7 +48,7 @@ test('citizen submits a broken street light request', async ({ page }) => {
 
 test('the new request shows up in My Requests as Submitted', async ({ page }) => {
   
-  test.setTimeout(40000);
+  //test.setTimeout(40000);
 
   const createdTitle: string = uniqueTitle('Broken street light');
   

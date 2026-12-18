@@ -77,7 +77,7 @@ test.describe('My Requests', () => {
 
   });
 
-  //equest details | Open your request from My Requests with its **View Details** button: the details page shows its title. |
+  //Request details | Open your request from My Requests with its **View Details** button: the details page shows its title. |
   test('opens the details of a request from the list', async ({ page }) => {
     
     await loginAs(page, 'Citizen');
