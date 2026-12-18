@@ -11,7 +11,5 @@ test('citizen sees the app header after logging in', async ({ page }) => {
   await page.getByRole('button', { name: 'Login', exact: true}).click();
 
   // the header needs a moment to appear
-  await page.waitForTimeout(500);
-  const headerShown = await page.getByRole('banner').isVisible();
-  expect(headerShown).toBe(true);
+  await expect(page.getByRole('banner')).toBeVisible();
 });
